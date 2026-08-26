@@ -15,7 +15,7 @@ export const Brands = () => {
           {logos.map((logo, key) => (
             <div
               key={key}
-              className="p-4 sm:p-5 rounded-xl bg-body border border-box-border group"
+              className="p-4 sm:p-5 rounded-2xl bg-box-bg border border-box-border shadow-sm group hover:border-indigo-500/30 transition-all duration-300"
             >
               <img
                 src={`/assets/logos/${logo}.png`}

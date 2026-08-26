@@ -1,20 +1,20 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg: 255 255 255;
+  --color-bg: 248 250 252;
   --color-box: 255 255 255;
-  --box-border: 229 231 235;
-  --box-sd: 226 232 240 / 0.5;
-  --heading-1: 23 37 84;
-  --heading-2: 31 41 55;
-  --heading-3: 55 65 81;
+  --box-border: 226 232 240;
+  --box-sd: 15 23 42 / 0.06;
+  --heading-1: 15 23 42;
+  --heading-2: 30 41 59;
+  --heading-3: 71 85 105;
 }
 
 .dark {
   --color-bg: 3 7 18;
   --color-box: 17 24 39;
   --box-border: 243 244 246 / 0.1;
-  --box-sd: transparent;
+  --box-sd: 0 0 0 / 0;
   --heading-1: 255 255 255;
   --heading-2: 243 244 246;
   --heading-3: 209 213 219;
@@ -35,6 +35,12 @@
   }
   .text-heading-3 {
     color: rgb(var(--heading-3));
+  }
+  .border-box-border {
+    border-color: rgb(var(--box-border));
+  }
+  .shadow-box-shadow {
+    box-shadow: 0 10px 25px -5px rgba(var(--box-sd)), 0 8px 10px -6px rgba(var(--box-sd));
   }
 }
 

@@ -9,47 +9,67 @@ export const Pricing = () => {
     <section id="pricing" className="py-5">
       {" "}
       <Container className="text-center">
-        <Title>Pricing </Title>
+        <Title>Transparent Pricing </Title>
         <Paragraph className="mt-4">
-          Choose the plan that's right for your business.
+          Scalable security plans designed to protect cloud infrastructures of any size.
         </Paragraph>
       </Container>
       <Container className="mt-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {pricingPlans.map((plan, key) => (
             <div key={key} className="relative group h-full">
-              <div className="bg-gradient-to-r from-blue-600 to-violet-600 p-1 rounded-3xl h-full">
+              <div
+                className={`p-[1px] rounded-3xl h-full transition-all duration-300 ${
+                  plan.bestValue
+                    ? "bg-gradient-to-b from-blue-600 via-indigo-600 to-cyan-500 shadow-lg shadow-indigo-500/15"
+                    : "bg-box-border/80 hover:bg-indigo-500/30"
+                }`}
+              >
                 <div
-                  className="bg-box-bg border border-box-border rounded-3xl shadow-lg shadow-box-shadow
+                  className="bg-box-bg rounded-3xl shadow-md shadow-box-shadow
                                 p-8 flex flex-col h-full relative"
                 >
                   {plan.bestValue && (
                     <div
-                      className="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary
+                      className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-blue-600 to-indigo-600
                                                     text-white text-xs font-bold uppercase tracking-wider
-                                                    px-3 py-1 rounded-full bg-gradient-to-r from-blue-600 to-violet-600"
+                                                    px-4 py-1 rounded-full shadow-md shadow-indigo-500/25"
                     >
                       Best Value
                     </div>
                   )}
                   <h3 className="text-2xl font-semibold text-heading-1">
-                    {" "}
                     {plan.title}
                   </h3>
                   <p className="mt-4 text-4xl font-bold text-heading-1">
-                    {" "}
                     {plan.price}
                   </p>
                   <ul className="mt-6 flex-1 space-y-3 text-left text-heading-3">
                     {plan.features.map((feature, keyFeatures) => (
-                      <li key={keyFeatures} className="flex items-center gap-2">
-                        <span className="text-primary">✅ </span>
-                        <span>{feature} </span>
+                      <li key={keyFeatures} className="flex items-center gap-2.5">
+                        <span className="text-blue-600 dark:text-blue-400 shrink-0">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            viewBox="0 0 20 20"
+                            fill="currentColor"
+                            className="w-5 h-5"
+                          >
+                            <path
+                              fillRule="evenodd"
+                              d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z"
+                              clipRule="evenodd"
+                            />
+                          </svg>
+                        </span>
+                        <span className="text-sm sm:text-base">{feature}</span>
                       </li>
                     ))}
                   </ul>
                   <div className="mt-8">
-                    <Button className="w-full transform transition-transform duration-300 hover:scale-105 text-white">
+                    <Button
+                      variant={plan.bestValue ? "primary" : "secondary"}
+                      className="w-full"
+                    >
                       Choose Plan
                     </Button>
                   </div>

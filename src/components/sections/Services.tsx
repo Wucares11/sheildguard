@@ -10,10 +10,10 @@ export const Services = () => {
       {" "}
       <Container className="space-y-10 md:space-y-12">
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <Title> Our AI Services</Title>
+          <Title> Enterprise Security Capabilities</Title>
           <Paragraph>
-            Unlock the potential of advanced machine learning, natural language
-            processing, and predictive analytics. Our services include:
+            Comprehensive zero-trust protection, autonomous threat neutralization, and continuous
+            cloud compliance built for mission-critical infrastructures.
           </Paragraph>
         </div>
 

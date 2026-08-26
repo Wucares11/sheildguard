@@ -3,13 +3,7 @@ import logo from "/assets/icon.svg";
 import { NavItem } from "../shared/NavItem";
 import { BtnLink } from "../shared/BtnLink";
 import { useThemeStore } from "../../store/ThemeStore";
-
-export const navItems = [
-  { href: "#", text: "Home" },
-  { href: "#services", text: "Services" },
-  { href: "#about-us", text: "About Us" },
-  { href: "#pricing", text: "Pricing" },
-];
+import { navItems } from "../../utils/nav-items";
 
 export const Navbar = () => {
   const { toggleTheme, theme } = useThemeStore();
@@ -21,9 +15,9 @@ export const Navbar = () => {
           {/* Logo */}
           <div className="min-w-max inline-flex relative">
             <a href="/" className="relative flex items-center gap-3">
-              <img src={logo} alt="EdgeAI Logo" className="w-10 h-10" />
+              <img src={logo} alt="ShieldGuard Logo" className="w-10 h-10" />
               <div className="inline-flex text-lg font-semibold text-heading-1">
-                EdgeAI
+                ShieldGuard
               </div>
             </a>
           </div>
@@ -47,14 +41,15 @@ export const Navbar = () => {
                             lg:pb-0 border-b border-box-border lg:border-0
                             px-6 lg:px-0"
             >
-              <BtnLink text="Get Started" href="#cta" className="" />
+              <BtnLink text="Get Protected" href="#cta" className="" />
             </div>
           </div>
 
           <div className="min-w-max flex items-center gap-x-3">
             <button
               onClick={toggleTheme}
-              className="outline-hidden flex relative text-heading-2 rounded-full p-2 lg:p-3 border border-box-border cursor-pointer"
+              aria-label="Toggle theme"
+              className="outline-hidden flex relative text-heading-2 rounded-full p-2.5 lg:p-3 border border-box-border bg-box-bg hover:bg-slate-100 dark:hover:bg-slate-800 shadow-sm hover:border-indigo-500/40 cursor-pointer transition-all duration-200"
             >
               {theme === "dark" ? (
                 <svg

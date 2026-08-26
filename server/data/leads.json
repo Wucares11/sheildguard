@@ -1,0 +1,72 @@
+{
+  "trials": [
+    {
+      "id": "trial_1787775265472_x1tek",
+      "type": "trial",
+      "email": "johnexpert200000@gmail.com",
+      "status": "active",
+      "createdAt": "2026-08-26T20:14:25.472Z"
+    },
+    {
+      "id": "trial_1787774953637_gu0jm",
+      "type": "trial",
+      "email": "johnexpert200000@gmail.com",
+      "status": "active",
+      "createdAt": "2026-08-26T20:09:13.637Z"
+    },
+    {
+      "id": "trial_1787774946284_etfwb",
+      "type": "trial",
+      "email": "johnexpert200000@gmail.com",
+      "status": "active",
+      "createdAt": "2026-08-26T20:09:06.284Z"
+    },
+    {
+      "id": "trial_1787774680368_whcj5",
+      "type": "trial",
+      "email": "demo@enterprise.com",
+      "status": "active",
+      "createdAt": "2026-08-26T20:04:40.368Z"
+    }
+  ],
+  "audits": [
+    {
+      "id": "audit_1787775286388_fycdp",
+      "type": "audit",
+      "companyName": "g",
+      "email": "johnexpert200000@gmail.com",
+      "cloudProvider": "AWS",
+      "endpoints": "50-250",
+      "message": "ffff",
+      "status": "pending",
+      "createdAt": "2026-08-26T20:14:46.388Z"
+    },
+    {
+      "id": "audit_1787774905682_484e6",
+      "type": "audit",
+      "companyName": "jjj",
+      "email": "johnexpert200000@gmail.com",
+      "cloudProvider": "AWS",
+      "endpoints": "50-250",
+      "message": "jjj",
+      "status": "pending",
+      "createdAt": "2026-08-26T20:08:25.682Z"
+    },
+    {
+      "id": "audit_1787774697785_tf124",
+      "type": "audit",
+      "companyName": "CyberCorp",
+      "email": "ciso@cybercorp.io",
+      "cloudProvider": "AWS",
+      "endpoints": "100-500",
+      "message": "Need immediate zero-trust audit.",
+      "status": "pending",
+      "createdAt": "2026-08-26T20:04:57.785Z"
+    }
+  ],
+  "stats": {
+    "threatsBlockedBase": 10485920,
+    "activeSOCs": 524,
+    "defenseUptime": "99.99%"
+  }
+}
